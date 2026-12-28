@@ -87,15 +87,13 @@ RVR & JC College of Engineering
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tummaalekhya17-spec&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=tummaalekhya17-spec&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tummaalekhya17-spec&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
+[View My GitHub Contributions](https://github.com/tummaalekhya17-spec)
 
 ---
 
