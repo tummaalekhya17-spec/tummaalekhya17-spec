@@ -54,14 +54,25 @@ An AI-powered interview evaluation and career recommendation application designe
 
 [View Project](https://github.com/tummaalekhya17-spec/NexusAI-Interview-Preparation-System)
 
-### 🌐 3W Social Post Application
+### 🌐 Commonplace – Full-Stack Social Media Application
 
-A mini social post application developed as a practical web development project.
+A responsive social networking application built using the MERN stack, designed for sharing posts and engaging with an online community.
 
-**Technologies:** React, Node.js, Express and MongoDB.
+**Key Features:**
 
-[View Project](https://github.com/tummaalekhya17-spec/3w-social-post)
+- User registration and authentication
+- Create and manage posts
+- Image uploads
+- Likes and comments
+- Search and post filtering
+- Dark and light modes
+- Responsive user interface
 
+**Technologies:** React, Node.js, Express.js, MongoDB, JavaScript.
+
+**Deployment:** Vercel (Frontend) and Render (Backend).
+
+[View Project](https://github.com/tummaalekhya17-spec/Commonplace) | [Live Demo](https://3w-social-post.vercel.app/)
 ---
 
 ## 🎓 Education
