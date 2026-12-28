@@ -52,7 +52,7 @@ An AI-powered interview evaluation and career recommendation application designe
 - Performance evaluation and feedback
 - Career recommendations
 
-[View Project](https://github.com/tummaalekhya17-spec/NexusAI-Interview-Preparation-System)
+[View Project](https://github.com/tummaalekhya17-spec/NexusAI-Interview-Preparation-System) | [Live Demo](https://nexusai-interview-preparation-system.onrender.com)
 
 ### 🌐 Commonplace – Full-Stack Social Media Application
 
