@@ -72,7 +72,24 @@ A responsive social networking application built using the MERN stack, designed 
 **Deployment:** Vercel (Frontend) and Render (Backend).
 
 [View Project](https://github.com/tummaalekhya17-spec/Commonplace)
+### 🛍️ E-Commerce Shopping Platform
 
+A responsive full-stack fashion e-commerce application featuring an interactive shopping experience and an administration dashboard.
+
+**Key Features:**
+
+- Interactive product galleries and image zoom
+- Product search, sorting and category filters
+- Shopping cart, wishlist and product comparison
+- Customer registration and authentication
+- PIN code delivery verification
+- Simulated checkout and order management
+- Admin dashboard and sales analytics
+- Responsive mobile-friendly interface
+
+**Technologies:** React, TypeScript, CSS, Vite, SQLite, Drizzle ORM and Cloudflare Workers.
+
+[View Project](https://github.com/tummaalekhya17-spec/E-Commerce-Shopping-Platform-Portfolio)
 
 ---
 
