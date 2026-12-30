@@ -52,8 +52,7 @@ An AI-powered interview evaluation and career recommendation application designe
 - Performance evaluation and feedback
 - Career recommendations
 
-[View Project](https://github.com/tummaalekhya17-spec/NexusAI-Interview-Preparation-System) | [Live Demo](https://nexusai-interview-preparation-system.onrender.com)
-
+[View Project](https://github.com/tummaalekhya17-spec/NexusAI-Interview-Preparation-System)
 ### 🌐 Commonplace – Full-Stack Social Media Application
 
 A responsive social networking application built using the MERN stack, designed for sharing posts and engaging with an online community.
@@ -72,7 +71,9 @@ A responsive social networking application built using the MERN stack, designed 
 
 **Deployment:** Vercel (Frontend) and Render (Backend).
 
-[View Project](https://github.com/tummaalekhya17-spec/Commonplace) | [Live Demo](https://3w-social-post.vercel.app/)
+[View Project](https://github.com/tummaalekhya17-spec/Commonplace)
+
+
 ---
 
 ## 🎓 Education
