@@ -91,6 +91,22 @@ A responsive full-stack fashion e-commerce application featuring an interactive 
 
 [View Project](https://github.com/tummaalekhya17-spec/E-Commerce-Shopping-Platform-Portfolio)
 
+### 🐍 LoopTrail – Python Learning Platform
+
+An interactive full-stack Python learning platform
+designed for students and aspiring developers.
+
+**Key Features:**
+- Structured Python curriculum and interactive lessons
+- Browser-based Python code execution
+- Coding challenges and quizzes
+- Smart Python tutor and debugging assistance
+- Personalized progress tracking
+- DSA and placement preparation
+
+**Technologies:** React, TypeScript, CSS, Pyodide, SQLite, Drizzle ORM and Cloudflare Workers.
+
+[View Project](https://github.com/tummaalekhya17-spec/LoopTrail-Python-Learning-Platform)
 ---
 
 ## 🎓 Education
